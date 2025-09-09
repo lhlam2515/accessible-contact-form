@@ -1,0 +1,32 @@
+@font-face {
+  font-family: "Karla";
+  src: url("../assets/fonts/Karla-VariableFont_wght.ttf") format("truetype");
+  font-weight: 400 700;
+}
+
+:root {
+  --font-family: "Karla", sans-serif;
+
+  --color-green-200: hsl(148, 38%, 91%);
+  --color-green-600: hsl(169, 82%, 27%);
+  --color-red: hsl(0, 66%, 54%);
+
+  --color-white: hsl(0, 0%, 100%);
+  --color-grey-500: hsl(186, 15%, 59%);
+  --color-grey-900: hsl(187, 24%, 22%);
+
+  --text-display: 700 2rem/1.2 var(--font-family);
+  --text-body: 400 1.125rem/1.5 var(--font-family);
+  --text-label: 400 1rem/1.5 var(--font-family);
+  --text-button: 700 1rem/1.5 var(--font-family);
+
+  --spacing-100: 0.5rem;
+  --spacing-200: 1rem;
+  --spacing-300: 1.5rem;
+  --spacing-400: 2rem;
+  --spacing-500: 2.5rem;
+
+  --icon-checkbox-check: url("../assets/images/icon-checkbox-check.svg");
+  --icon-radio-selected: url("../assets/images/icon-radio-selected.svg");
+  --icon-succecss-check: url("../assets/images/icon-success-check.svg");
+}
