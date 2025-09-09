@@ -14,7 +14,7 @@ body {
   flex-direction: column;
   gap: var(--spacing-400);
   width: min(90%, 40rem);
-  margin-block: var(--spacing-500);
+  margin-block: 15vh;
   padding: var(--spacing-400) var(--spacing-300);
   border-radius: 1rem;
   background-color: var(--color-white);
