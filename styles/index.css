@@ -74,6 +74,10 @@ body {
   cursor: pointer;
 }
 
+.form-input[aria-invalid="true"] {
+  border-color: var(--color-red);
+}
+
 .radio-group {
   display: flex;
   flex-wrap: wrap;
