@@ -168,3 +168,41 @@ body {
   background-color: var(--color-grey-900);
   cursor: pointer;
 }
+
+.success-modal {
+  display: none;
+  position: fixed;
+  left: 50%;
+  top: 10%;
+  transform: translate(-50%, -50%);
+  width: clamp(40ch, 80%, 28rem);
+  flex-direction: column;
+  gap: var(--spacing-100);
+  padding: var(--spacing-300) var(--spacing-200);
+  border-radius: 0.5rem;
+  background-color: var(--color-grey-900);
+}
+
+.success-modal[open] {
+  display: flex;
+}
+
+.success-message {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-200);
+  font: var(--text-button);
+  color: var(--color-white);
+}
+
+.success-message::before {
+  content: "";
+  width: 1.125rem;
+  height: 1.125rem;
+  background: var(--icon-success-check) no-repeat center/cover;
+}
+
+.success-description {
+  font: var(--text-label);
+  color: var(--color-green-200);
+}
