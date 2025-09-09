@@ -1,52 +1,145 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
-  
-  <title>Frontend Mentor | Contact form</title>
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/images/favicon-32x32.png"
+    />
 
-  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
-  <style>
-    .attribution { font-size: 11px; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
-  </style>
-</head>
-<body>
+    <title>Frontend Mentor | Contact form</title>
+  </head>
+  <body>
+    <main class="container">
+      <h1 class="title">Contact Us</h1>
+      <form action="" id="contact-form" class="contact-form" novalidate>
+        <div class="form-field">
+          <label for="first-name">First Name</label>
+          <input
+            type="text"
+            id="first-name"
+            name="first-name"
+            aria-invalid="false"
+            aria-describedby="first-name-error"
+            autocomplete="given-name"
+            required
+          />
+          <span id="first-name-error" class="error-message">
+            <!-- This field is required -->
+          </span>
+        </div>
+        <div class="form-field">
+          <label for="last-name">Last Name</label>
+          <input
+            type="text"
+            id="last-name"
+            name="last-name"
+            aria-invalid="false"
+            aria-describedby="last-name-error"
+            autocomplete="family-name"
+            required
+          />
+          <span id="last-name-error" class="error-message">
+            <!-- This field is required -->
+          </span>
+        </div>
+        <div class="form-field">
+          <label for="email">Email Address</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            aria-invalid="false"
+            aria-describedby="email-error"
+            autocomplete="email"
+            required
+          />
+          <span id="email-error" class="error-message">
+            <!-- Please enter a valid email address -->
+            <!-- This field is required -->
+          </span>
+        </div>
+        <fieldset class="form-field" aria-describedby="query-type-error">
+          <legend>Query Type</legend>
 
-  Contact Us
+          <ul class="radio-group">
+            <li class="radio-option">
+              <input
+                type="radio"
+                id="general-enquiry"
+                name="query-type"
+                value="general-enquiry"
+                aria-invalid="true"
+                aria-describedby="query-type-error"
+              />
+              <label for="general-enquiry">General Enquiry</label>
+            </li>
+            <li class="radio-option">
+              <input
+                type="radio"
+                id="support-request"
+                name="query-type"
+                value="support-request"
+                aria-invalid="true"
+                aria-describedby="query-type-error"
+              />
+              <label for="support-request">Support Request</label>
+            </li>
+          </ul>
 
-  First Name
-  This field is required
+          <span id="query-type-error" class="error-message">
+            <!-- Please select a query type -->
+          </span>
+        </fieldset>
+        <div class="form-field">
+          <label for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            aria-invalid="true"
+            aria-describedby="message-error"
+            required
+          ></textarea>
+          <span id="message-error" class="error-message"
+            >This field is required</span
+          >
+        </div>
+        <div class="form-field">
+          <div class="checkbox-wrapper">
+            <input
+              type="checkbox"
+              id="consent"
+              name="consent"
+              aria-invalid="false"
+              aria-describedby="consent-error"
+              required
+            />
+            <label for="consent">
+              I consent to being contacted by the team
+            </label>
+          </div>
+          <span id="consent-error" class="error-message">
+            <!-- You must consent to continue -->
+          </span>
+        </div>
 
-  Last Name
-  This field is required
-
-  Email Address
-  Please enter a valid email address
-  This field is required
-
-  Query Type
-  General Enquiry
-  Support Request
-  Please select a query type
-
-  Message
-  This field is required
-
-  I consent to being contacted by the team
-  To submit this form, please consent to being contacted
-
-  Submit
-
-  Message Sent!
-  Thanks for completing the form. We'll be in touch soon!
-  
-  <div class="attribution">
+        <button type="submit">Submit</button>
+      </form>
+    </main>
+    <dialog id="success-modal" class="success-modal" aria-live="assertive">
+      <h3 class="success-message">Message Sent!</h3>
+      <p class="success-description">
+        Thanks for completing the form. We'll be in touch soon!
+      </p>
+    </dialog>
+    <!-- <div class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
-    Coded by <a href="#">Your Name Here</a>.
-  </div>
-</body>
+    Coded by <a href="https://github.com/lhlam2515">lhlam2515</a>.
+  </div> -->
+  </body>
 </html>
