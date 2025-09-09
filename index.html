@@ -12,6 +12,7 @@
     />
 
     <title>Frontend Mentor | Contact form</title>
+    <link rel="stylesheet" href="./styles/index.css" />
   </head>
   <body>
     <main class="container">
@@ -73,8 +74,6 @@
                 id="general-enquiry"
                 name="query-type"
                 value="general-enquiry"
-                aria-invalid="true"
-                aria-describedby="query-type-error"
               />
               <label for="general-enquiry">General Enquiry</label>
             </li>
@@ -84,8 +83,6 @@
                 id="support-request"
                 name="query-type"
                 value="support-request"
-                aria-invalid="true"
-                aria-describedby="query-type-error"
               />
               <label for="support-request">Support Request</label>
             </li>
@@ -101,13 +98,13 @@
             id="message"
             name="message"
             rows="5"
-            aria-invalid="true"
+            aria-invalid="false"
             aria-describedby="message-error"
             required
           ></textarea>
-          <span id="message-error" class="error-message"
-            >This field is required</span
-          >
+          <span id="message-error" class="error-message">
+            <!-- This field is required -->
+          </span>
         </div>
         <div class="form-field">
           <div class="checkbox-wrapper">
